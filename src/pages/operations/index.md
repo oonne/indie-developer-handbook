@@ -39,3 +39,14 @@
 - [华为](https://developer.huawei.com/consumer/cn/console/overview)
 
 - [快应用](https://www.quickapp.cn/myCenter/)
+
+- [海外广告 Google Adsense](https://adsense.google.com/adsense)
+
+## 海外收款
+
+- [Paddle](https://www.paddle.com/)
+- [Stripe](https://stripe.com/)
+- [Paypro](https://payproglobal.com/)
+- [Lemon Squeezy](https://www.lemonsqueezy.com/)
+- [Creem](https://www.creem.io/)
+- [Paypal](https://www.paypal.com/)

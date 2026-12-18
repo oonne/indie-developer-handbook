@@ -14,6 +14,16 @@
 
 - [Semrush 关键词详细分析](https://www.semrush.com/)
 
+## 产品优化
+
+- [Microsoft Clarity](https://clarity.microsoft.com/)
+
+> 热力图、会话回放。
+
+- [PostHog](https://posthog.com/)
+
+> 分析用户行为，AB测试。
+
 ## 榜单
 
 > 学习优秀的产品，寻找潜在的机会。
